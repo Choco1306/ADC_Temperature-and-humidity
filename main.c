@@ -112,9 +112,7 @@ int main(void) {
     USART1_Init_Config(115200);
     ADC1_Init_Config();
 
-    printf("\r\n========================================\r\n");
     printf("  STM32F103 - TEMPERATURE & HUMIDITY    \r\n");
-    printf("========================================\r\n");
 
     while (1) {
         // Read raw ADC values (PA0: Temperature, PA1: Humidity)

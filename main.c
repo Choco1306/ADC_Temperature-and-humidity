@@ -8,7 +8,7 @@
 
 // ================= CẤU HÌNH THÔNG SỐ PHẦN CỨNG =================
 #define VREF_MV                 3300.0f  // Điện áp tham chiếu VDDA/VREF+ (mV)
-#define R_REF_KOHM              33.0f    // Điện trở mẫu R_ref trong cầu phân áp (kOhm)
+#define R_REF_KOHM              10.0f    // Điện trở mẫu R_ref trong cầu phân áp (kOhm) mặc định là 33.0f , 103 là 10.0f
 
 // Cấu hình chiều mắc cầu phân áp tại chân PA1:
 // 1: 3.3V --- [R_ref] --- PA1 --- [HR202] --- GND
